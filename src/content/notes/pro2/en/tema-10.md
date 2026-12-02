@@ -5,6 +5,7 @@ readTime: "20 min"
 order: 11
 draft: false
 isUpdated: 1
+hasSolutions: true
 ---
 
 ## 10.1 Internal Structure: Double Link and Sentinels

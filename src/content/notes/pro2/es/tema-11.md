@@ -5,6 +5,7 @@ readTime: "20 minutos"
 order: 12
 draft: false
 isNew: true
+hasSolutions: true
 ---
 
 ## 11.1 Estructura interna: Nodos y Punteros

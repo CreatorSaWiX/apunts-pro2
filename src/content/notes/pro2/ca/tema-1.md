@@ -3,6 +3,7 @@ title: "Tema 1: Classes i orientació a objectes"
 description: "Classes i disseny modular"
 readTime: "10 min"
 order: 1
+hasSolutions: true
 ---
 
 ## 1.1 Repàs: structs i pas de paràmetres

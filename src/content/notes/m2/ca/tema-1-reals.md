@@ -4,6 +4,7 @@ description: "Valor absoluts, desigualtats i nombres complexos. Propietats bàsi
 order: 1
 readTime: "10 min"
 subject: "m2"
+hasSolutions: true
 ---
 
 ## 1.1 Definició

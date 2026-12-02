@@ -4,6 +4,7 @@ description: "Backtracking (vuelta atrás), generación de subconjuntos y permut
 readTime: "12 min"
 order: 7
 draft: false
+hasSolutions: true
 ---
 
 ## 6.1. Esquema canónico de backtracking

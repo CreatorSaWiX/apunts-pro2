@@ -13,6 +13,7 @@ const personalNotes = defineCollection({
         draft: z.boolean().optional().default(false),
         isNew: z.boolean().optional().default(false),
         isUpdated: z.number().optional(),
+        hasSolutions: z.boolean().optional().default(false),
         content: z.string()
     }),
     transform: (document) => {

@@ -4,6 +4,7 @@ description: "Rol del SO, modos de ejecución, llamadas a sistema, shell, inodos
 readTime: "15 min"
 order: 1
 draft: false
+hasSolutions: true
 ---
 
 ## 1.1 Introducción a SO

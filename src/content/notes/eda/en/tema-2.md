@@ -4,6 +4,7 @@ description: "Divide-and-conquer and subtractive recurrences, sorting (MergeSort
 readTime: "45 min"
 order: 2
 draft: false
+hasSolutions: true
 ---
 
 The **divide and conquer** paradigm decomposes a problem of size $n$ into smaller subproblems of the same type, solves them recursively, and combines their solutions to construct the global result.

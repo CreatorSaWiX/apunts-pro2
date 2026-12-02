@@ -4,6 +4,7 @@ description: "Makefiles, llamadas de bajo nivel, herramientas de inspección y g
 readTime: "15 min"
 order: 2
 draft: false
+hasSolutions: true
 ---
 
 ## 2.1 Ciclo de compilación en UNIX

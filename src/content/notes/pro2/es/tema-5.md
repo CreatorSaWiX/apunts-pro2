@@ -3,6 +3,7 @@ title: "Tema 5: Colas de prioridad y árboles generales"
 description: "Estructuras avanzadas de binary heaps para colas y árboles generales."
 readTime: "8 min"
 order: 5
+hasSolutions: true
 ---
 
 ## 5.1 La cola de prioridad

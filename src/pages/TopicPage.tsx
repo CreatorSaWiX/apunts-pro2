@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useParams, Navigate, Link } from 'react-router-dom';
 import { m as motion, useScroll, useSpring, AnimatePresence } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
@@ -8,6 +8,8 @@ import { MarkdownRenderer } from "../markdown/MarkdownRenderer";
 import Spinner from '../components/ui/Spinner';
 import { checkPdfsAvailability } from '../lib/mediaUtils';
 import { getCachedNotes, loadAllPersonalNotes } from '../hooks/useAvailableSubjects';
+import { useTopicToc } from '../components/topic/useTopicToc';
+import { DesktopTableOfContents, MobileTableOfContents } from '../components/topic/TableOfContents';
 import type { PersonalNote } from 'content-collections';
 
 
@@ -62,6 +64,40 @@ const TopicPage: React.FC = () => {
         restDelta: 0.001
     });
 
+    // Hierarchical Table of Contents (#, ##, ###) & live scroll-spy
+    const contentRef = useRef<HTMLDivElement | null>(null);
+    const tocKey = topic ? `${topic.slug}:${topic.lang}:${topic.content.length}` : '';
+    const {
+        headings,
+        activeId,
+        activeHeading,
+        readProgress,
+        scrollToHeading,
+    } = useTopicToc(contentRef, tocKey);
+    const hasToc = headings.length >= 2;
+
+    // Desktop Focus Mode toggle (persisted so reader's preference carries across topics)
+    const [isDesktopTocOpen, setIsDesktopTocOpen] = useState<boolean>(() => {
+        if (typeof window === 'undefined') return true;
+        try {
+            return localStorage.getItem('apunts_desktop_toc_open') !== 'false';
+        } catch {
+            return true;
+        }
+    });
+
+    const toggleDesktopToc = React.useCallback(() => {
+        setIsDesktopTocOpen((prev) => {
+            const next = !prev;
+            try {
+                localStorage.setItem('apunts_desktop_toc_open', String(next));
+            } catch {
+                // Ignore storage quota errors
+            }
+            return next;
+        });
+    }, []);
+
     const isLab = topic?.slug.includes('-lab-');
     const filename = topic ? topic.slug.replace(new RegExp(`^${topic.subject}-`), '') : '';
 
@@ -101,7 +137,9 @@ const TopicPage: React.FC = () => {
     }, [topic, isLab, preferredLang, id, allPersonalNotes]);
 
     useEffect(() => {
-        window.scrollTo(0, 0);
+        if (!window.location.hash) {
+            window.scrollTo(0, 0);
+        }
 
         if (topic && filename) {
             const controller = new AbortController();
@@ -142,13 +180,48 @@ const TopicPage: React.FC = () => {
         <div className="min-h-screen relative z-10">
             {/* Reading Progress Bar - Sticky Top */}
             <motion.div
-                className="fixed top-0 left-0 right-0 h-1 bg-linear-to-r from-sky-400 to-indigo-500 origin-left z-50 shadow-[0_0_10px_rgba(56,189,248,0.5)]"
-                style={{ scaleX }}
+                className="fixed top-0 left-0 right-0 h-[3px] origin-left z-50"
+                style={{
+                    scaleX,
+                    background: 'linear-gradient(to right, var(--primary, #38bdf8), var(--accent, #818cf8))',
+                    boxShadow: '0 0 12px rgba(var(--primary-rgb, 56, 189, 248), 0.55)',
+                }}
             />
 
-            <div className="pt-16 sm:pt-24 md:pt-28 pb-28 md:pb-20 px-4 sm:px-8 max-w-5xl mx-auto">
-                {/* Header */}
-                <div className="mb-8 border-b border-white/5 pb-8 relative">
+            {/* Mobile & Tablet Floating Top Glass TOC Pill + BottomSheet (< xl) */}
+            {hasToc && (
+                <MobileTableOfContents
+                    headings={headings}
+                    activeId={activeId}
+                    activeHeading={activeHeading}
+                    readProgress={readProgress}
+                    onSelect={scrollToHeading}
+                />
+            )}
+
+            {/* Desktop Permanently-Fixed Right TOC Rail + Focus Mode Handle (xl+) */}
+            {hasToc && (
+                <DesktopTableOfContents
+                    headings={headings}
+                    activeId={activeId}
+                    activeHeading={activeHeading}
+                    readProgress={readProgress}
+                    onSelect={scrollToHeading}
+                    isOpen={isDesktopTocOpen}
+                    onToggle={toggleDesktopToc}
+                />
+            )}
+
+            <div
+                className={`transition-[padding] duration-300 ease-out ${
+                    hasToc && isDesktopTocOpen ? 'xl:pr-[308px] 2xl:pr-[324px]' : ''
+                }`}
+            >
+                <article
+                    className={`${hasToc ? 'pt-20' : 'pt-16'} sm:pt-24 md:pt-28 pb-28 md:pb-20 px-4 sm:px-8 max-w-5xl mx-auto w-full`}
+                >
+                        {/* Header */}
+                        <div className="mb-8 border-b border-white/5 pb-8 relative">
                     {/* PDF Download Button UI - Absolute Floating */}
                     <div className={`absolute top-0 right-0 z-20 ${(availablePdfs.ca || availablePdfs.es || embeddedPdfUrl) ? '' : 'hidden'}`}>
                         {embeddedPdfUrl ? (
@@ -235,57 +308,58 @@ const TopicPage: React.FC = () => {
                             </div>
                         )}
                     </div>
-                </div>
+                        </div>
 
-                {/* Content */}
-                <div className="prose prose-invert prose-lg max-w-none heading-reset">
-                    <MarkdownRenderer content={topic.content} />
-                </div>
+                        {/* Content */}
+                        <div ref={contentRef} className="prose prose-invert prose-lg max-w-none heading-reset">
+                            <MarkdownRenderer content={topic.content} />
+                        </div>
 
-                {/* Navigation Footer */}
-                <div className="mt-20 pt-10 border-t border-white/5 grid grid-cols-1 md:grid-cols-2 gap-6">
-                    {prevTopic ? (
-                        <Link
-                            to={`/tema/${prevTopic.slug}`}
-                            className="group relative p-6 rounded-3xl border border-white/5 bg-white/2 hover:bg-white/4 hover:border-white/10 transition overflow-hidden"
-                        >
-                            <div
-                                className="absolute inset-0 bg-linear-to-r from-sky-500/0 via-sky-500/0 to-sky-500/0 group-hover:via-sky-500/5 transition duration-500" />
-                            <div className="relative z-10">
-                                <div
-                                    className="text-xs font-semibold text-slate-500 uppercase tracking-widest mb-2 flex items-center gap-2">
-                                    <ArrowLeft size={12} /> {t('common.previous', 'Anterior')}
-                                </div>
-                                <div
-                                    className="text-xl font-bold text-slate-200 group-hover:text-white transition-colors">
-                                    {prevTopic.title}
-                                </div>
-                            </div>
-                        </Link>
-                    ) : <div />}
+                        {/* Navigation Footer */}
+                        <div className="mt-20 pt-10 border-t border-white/5 grid grid-cols-1 md:grid-cols-2 gap-6">
+                            {prevTopic ? (
+                                <Link
+                                    to={`/tema/${prevTopic.slug}`}
+                                    className="group relative p-6 rounded-3xl border border-white/5 bg-white/2 hover:bg-white/4 hover:border-white/10 transition overflow-hidden"
+                                >
+                                    <div
+                                        className="absolute inset-0 bg-linear-to-r from-sky-500/0 via-sky-500/0 to-sky-500/0 group-hover:via-sky-500/5 transition duration-500" />
+                                    <div className="relative z-10">
+                                        <div
+                                            className="text-xs font-semibold text-slate-500 uppercase tracking-widest mb-2 flex items-center gap-2">
+                                            <ArrowLeft size={12} /> {t('common.previous', 'Anterior')}
+                                        </div>
+                                        <div
+                                            className="text-xl font-bold text-slate-200 group-hover:text-white transition-colors">
+                                            {prevTopic.title}
+                                        </div>
+                                    </div>
+                                </Link>
+                            ) : <div />}
 
-                    {nextTopic ? (
-                        <Link
-                            to={`/tema/${nextTopic.slug}`}
-                            className="group relative p-6 rounded-3xl border border-white/5 bg-white/2 hover:bg-white/4 hover:border-white/10 transition overflow-hidden text-right"
-                        >
-                            <div
-                                className="absolute inset-0 bg-linear-to-l from-sky-500/0 via-sky-500/0 to-sky-500/0 group-hover:via-sky-500/5 transition duration-500" />
-                            <div className="relative z-10">
-                                <div
-                                    className="text-xs font-semibold text-slate-500 uppercase tracking-widest mb-2 flex items-center justify-end gap-2">
-                                    {t('common.next', 'Següent')} <ArrowRight size={12} />
-                                </div>
-                                <div
-                                    className="text-xl font-bold text-slate-200 group-hover:text-white transition-colors">
-                                    {nextTopic.title}
-                                </div>
-                            </div>
-                        </Link>
-                    ) : <div />}
+                            {nextTopic ? (
+                                <Link
+                                    to={`/tema/${nextTopic.slug}`}
+                                    className="group relative p-6 rounded-3xl border border-white/5 bg-white/2 hover:bg-white/4 hover:border-white/10 transition overflow-hidden text-right"
+                                >
+                                    <div
+                                        className="absolute inset-0 bg-linear-to-l from-sky-500/0 via-sky-500/0 to-sky-500/0 group-hover:via-sky-500/5 transition duration-500" />
+                                    <div className="relative z-10">
+                                        <div
+                                            className="text-xs font-semibold text-slate-500 uppercase tracking-widest mb-2 flex items-center justify-end gap-2">
+                                            {t('common.next', 'Següent')} <ArrowRight size={12} />
+                                        </div>
+                                        <div
+                                            className="text-xl font-bold text-slate-200 group-hover:text-white transition-colors">
+                                            {nextTopic.title}
+                                        </div>
+                                    </div>
+                                </Link>
+                            ) : <div />}
+                        </div>
+                    </article>
                 </div>
             </div>
-        </div>
     );
 };
 

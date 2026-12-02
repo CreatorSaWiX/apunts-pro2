@@ -4,6 +4,7 @@ description: "Backtracking, generating subsets and permutations, derangements, n
 readTime: "12 min"
 order: 7
 draft: false
+hasSolutions: true
 ---
 
 ## 6.1. Canonical Backtracking Schema
@@ -145,7 +146,7 @@ Place $n$ queens on an $n \times n$ chessboard so that none attack each other (a
   * Ascending diagonal (↗): Index sum is constant: $i + j \in [0, 2n - 2]$ $\implies$ `md1[i + j]`.
   * Descending diagonal (↘): Index difference is constant: $i - j + (n - 1) \in [0, 2n - 2]$ $\implies$ `md2[i - j + n - 1]`.
 
-```cpp
+<!-- ```cpp
 int queens(int i, int n, vector<bool>& mc, vector<bool>& md1, vector<bool>& md2) {
     if (i == n) return 1; // n queens placed successfully
     int total = 0;
@@ -159,7 +160,7 @@ int queens(int i, int n, vector<bool>& mc, vector<bool>& md1, vector<bool>& md2)
     }
     return total;
 }
-```
+``` -->
 
 :::nqueensviz
 :::

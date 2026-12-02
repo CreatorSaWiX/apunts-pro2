@@ -3,6 +3,7 @@ title: "Topic 2: Stacks and queues"
 description: "Restricted access linear data structures and conventions in C++."
 readTime: "8 min"
 order: 2
+hasSolutions: true
 ---
 
 ## 2.1 C++ Conventions

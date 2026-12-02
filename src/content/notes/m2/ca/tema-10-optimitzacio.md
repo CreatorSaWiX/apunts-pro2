@@ -6,6 +6,7 @@ readTime: "45 min"
 subject: "m2"
 draft: false
 isNew: true
+hasSolutions: true
 ---
 
 L'optimització consisteix a trobar els valors on una funció assoleix el seu màxim o mínim. En vàries variables, distingim tres escenaris: extrems **lliures** (sense restriccions), extrems **condicionats** (sobre una corba o superfície) i extrems **absoluts** (en un domini tancat i acotat).

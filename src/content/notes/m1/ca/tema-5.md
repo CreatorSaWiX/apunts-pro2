@@ -6,6 +6,7 @@ readTime: "25 min"
 subject: "m1"
 draft: false
 isNew: true
+hasSolutions: true
 ---
 
 ## 1. Àlgebra de matrius i rang

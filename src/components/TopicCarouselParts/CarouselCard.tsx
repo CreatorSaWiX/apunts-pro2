@@ -22,7 +22,7 @@ export interface CarouselCardProps {
     seenNewTopics: Set<string>;
     seenVersions: Record<string, number>;
     onCardClick: (index: number) => void;
-    topicMeta?: { hasNew: boolean; newestUpdate: number };
+    topicMeta?: { hasNew: boolean; newestUpdate: number; hasSolutions?: boolean };
     t: TFunction;
 }
 
@@ -51,6 +51,7 @@ export const CarouselCard = React.memo(({
 
     const hasNewTag = topicMeta?.hasNew ?? false;
     const newestUpdate = topicMeta?.newestUpdate ?? 0;
+    const hasSolutions = topicMeta?.hasSolutions ?? !!topic.hasSolutions;
 
     const isTopicNew = hasNewTag && !seenNewTopics.has(topic.slug);
     const isTopicUpdated = !isTopicNew && newestUpdate > (seenVersions[topic.slug] || 0);
@@ -171,22 +172,24 @@ export const CarouselCard = React.memo(({
                                         <span className="truncate">Test</span>
                                     </motion.div>
 
-                                    <motion.div
-                                        role="button"
-                                        tabIndex={0}
-                                        onKeyDown={(e) => { if (e.key === 'Enter') { e.currentTarget.click(); } }}
-                                        whileTap={{ scale: 0.96 }}
-                                        onClick={(e) => { 
-                                            e.stopPropagation(); 
-                                            hapticLight();
-                                            markAsSeen(topic.slug, newestUpdate); 
-                                            navigate(getTopicSolutionRoute(topic.slug));
-                                        }}
-                                        className="flex-1 text-slate-300 hover:text-emerald-400 text-[11px] min-[390px]:text-xs font-semibold flex items-center justify-center gap-1.5 transition-colors bg-slate-800/50 py-2.5 min-[390px]:py-3 rounded-lg border border-white/5 hover:bg-emerald-500/10 hover:border-emerald-500/20 shadow-inner cursor-pointer whitespace-nowrap overflow-hidden"
-                                    >
-                                        {isProgrammingSubject(subject) ? <Terminal size={13} className="shrink-0" /> : <Calculator size={13} className="shrink-0" />}
-                                        <span className="truncate">{getTopicSolutionLabel(subject, topic.slug, t)}</span>
-                                    </motion.div>
+                                    {hasSolutions && (
+                                        <motion.div
+                                            role="button"
+                                            tabIndex={0}
+                                            onKeyDown={(e) => { if (e.key === 'Enter') { e.currentTarget.click(); } }}
+                                            whileTap={{ scale: 0.96 }}
+                                            onClick={(e) => { 
+                                                e.stopPropagation(); 
+                                                hapticLight();
+                                                markAsSeen(topic.slug, newestUpdate); 
+                                                navigate(getTopicSolutionRoute(topic.slug));
+                                            }}
+                                            className="flex-1 text-slate-300 hover:text-emerald-400 text-[11px] min-[390px]:text-xs font-semibold flex items-center justify-center gap-1.5 transition-colors bg-slate-800/50 py-2.5 min-[390px]:py-3 rounded-lg border border-white/5 hover:bg-emerald-500/10 hover:border-emerald-500/20 shadow-inner cursor-pointer whitespace-nowrap overflow-hidden"
+                                        >
+                                            {isProgrammingSubject(subject) ? <Terminal size={13} className="shrink-0" /> : <Calculator size={13} className="shrink-0" />}
+                                            <span className="truncate">{getTopicSolutionLabel(subject, topic.slug, t)}</span>
+                                        </motion.div>
+                                    )}
                                 </div>
                             </div>
                         </div>

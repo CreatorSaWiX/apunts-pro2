@@ -3,6 +3,7 @@ title: "Topic 1: Classes and object orientation"
 description: "Classes and modular design"
 readTime: "10 min"
 order: 1
+hasSolutions: true
 ---
 
 ## 1.1 Review: structs and parameter passing

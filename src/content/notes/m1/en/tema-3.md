@@ -3,6 +3,7 @@ title: "Topic 3: Eulerian and Hamiltonian Graphs"
 description: "Paths and cycles and their associated theorems."
 readTime: "15 Min"
 order: 3
+hasSolutions: true
 ---
 
 Eulerian and Hamiltonian graphs answer two classic problems: traversing all edges without repeating any (Eulerian) and traversing all vertices without repeating any (Hamiltonian).

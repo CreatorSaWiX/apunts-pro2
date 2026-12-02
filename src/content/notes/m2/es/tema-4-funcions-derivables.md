@@ -4,6 +4,7 @@ description: "Estudio del cambio instantáneo, reglas de derivación, teoremas f
 order: 4
 readTime: "25 min"
 subject: "m2"
+hasSolutions: true
 ---
 
 En este tema aprenderemos a medir a qué velocidad se mueven las funciones. Si en el tema anterior estudiamos los límites para saber hacia dónde iba una función, ahora estudiaremos su cambio instantáneo.

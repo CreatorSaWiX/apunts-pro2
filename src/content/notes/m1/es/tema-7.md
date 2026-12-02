@@ -6,6 +6,7 @@ readTime: "19 min"
 subject: "m1"
 draft: false
 isNew: true
+hasSolutions: true
 ---
 
 ## 0. Transformaciones geométricas

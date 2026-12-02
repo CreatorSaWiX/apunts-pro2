@@ -6,6 +6,7 @@ readTime: "20 min"
 subject: "m2"
 draft: false
 isUpdated: 2
+hasSolutions: true
 ---
 
 ## 1. Partial and directional derivatives

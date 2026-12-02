@@ -3,6 +3,7 @@ title: "Tema 4: Árboles y árboles generadores"
 description: "La estructura estrella. Caracterización y la secuencia de Prüfer."
 readTime: "20 Min"
 order: 4
+hasSolutions: true
 ---
 
 Un árbol es la estructura preferida de la informática para representar jerarquías. A diferencia de un grafo arbitrario donde puedes quedar atrapado en un ciclo (rotonda), los árboles se expanden puramente sin rutas de retorno.

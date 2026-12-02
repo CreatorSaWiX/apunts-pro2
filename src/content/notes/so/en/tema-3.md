@@ -4,6 +4,7 @@ description: "Processes"
 readTime: "25 min"
 order: 3
 draft: false
+hasSolutions: true
 ---
 
 ## 3.1 What is a process?

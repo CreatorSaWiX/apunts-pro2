@@ -3,6 +3,7 @@ title: "Tema 6: Arbres de cerca i maps"
 description: "BSTs per a cerques logarítmiques i el potent contenidor associatiu map<K, V>."
 readTime: "10 min"
 order: 6
+hasSolutions: true
 ---
 
 ## 6.1 El problema de la cerca

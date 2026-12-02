@@ -4,6 +4,7 @@ description: "Eficiencia algorítmica, notación asintótica (O, Ω, Θ), análi
 readTime: "20 min"
 order: 1
 draft: false
+hasSolutions: true
 ---
 
 El tiempo de ejecución de un algoritmo, $T(n)$, se evalúa en función del **tamaño de la entrada** ($n$):

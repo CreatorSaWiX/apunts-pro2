@@ -3,6 +3,7 @@ title: "Tema 2: Recorreguts, connexió i DFS"
 description: "Camins, vèrtexs de tall, distàncies i l'algorisme de Cerca en Profunditat."
 readTime: "12 Min"
 order: 2
+hasSolutions: true
 ---
 
 ## 1. Conceptes

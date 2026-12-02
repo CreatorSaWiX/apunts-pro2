@@ -603,7 +603,8 @@
     "offline": "Almacenamiento",
     "shortcuts": "Atajos",
     "ai": "Asistente IA",
-    "about": "Acerca de"
+    "about": "Acerca de",
+    "expandNav": "Expandir navegación"
   },
   "hero": {
     "newVersion": "Hay una nueva versión",
@@ -628,7 +629,14 @@
     "download": "Descargar",
     "mobilePdfTip": "Puedes descargar o abrir el documento a pantalla completa.",
     "pdfFallbackNotice": "Tu navegador móvil no permite previsualizar el PDF aquí dentro, pero puedes abrirlo o descargarlo directamente con los botones.",
-    "readTime": "minutos de lectura"
+    "readTime": "minutos de lectura",
+    "toc": {
+      "onThisPage": "En esta página",
+      "sections": "secciones",
+      "backToTop": "Volver arriba",
+      "hideToc": "Modo enfoque (ocultar índice)",
+      "showToc": "Abrir índice"
+    }
   },
   "solutions": {
     "title": "Solucionarios de",

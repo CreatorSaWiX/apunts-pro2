@@ -4,6 +4,7 @@ description: "Estudi del canvi instantani, regles de derivació, teoremes foname
 order: 4
 readTime: "25 min"
 subject: "m2"
+hasSolutions: true
 ---
 
 En aquest tema aprendrem a mesurar a quina velocitat es mouen les funcions. Si al tema anterior vam estudiar els límits per saber cap a on anava una funció, ara n'estudiarem el canvi instantani.

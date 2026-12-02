@@ -3,7 +3,7 @@ title: "Tema 9: Emmagatzemament i mètodes d'accés"
 description: "Arquitectura física i virtual (espais de taules i d'agrupació, pàgines, RID), arbres B+ (estructura, validació i dimensionament), índexs agrupats vs no agrupats, multiatribut, intersecció de RIDs i càlcul de costos."
 readTime: "12 min"
 order: 12
-draft: true
+draft: false
 ---
 
 Les dades es guarden en **pàgines** de mida fixa en memòria externa. El cost d'una consulta es mesura exclusivament en **nombre de pàgines llegides (E/S)** (sense comptar CPU).

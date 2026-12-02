@@ -6,6 +6,7 @@ readTime: "45 min"
 subject: "m2"
 draft: false
 isNew: true
+hasSolutions: true
 ---
 
 La optimización consiste en encontrar los valores donde una función alcanza su máximo o mínimo. En varias variables, distinguimos tres escenarios: extremos **libres** (sin restricciones), extremos **condicionados** (sobre una curva o superficie) y extremos **absolutos** (en un dominio cerrado y acotado).

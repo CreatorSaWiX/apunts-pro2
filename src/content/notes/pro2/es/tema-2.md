@@ -3,6 +3,7 @@ title: "Tema 2: Pilas y colas"
 description: "Estructuras de datos lineales de acceso restringido y convenciones en C++."
 readTime: "8 min"
 order: 2
+hasSolutions: true
 ---
 
 ## 2.1 Convenciones de C++

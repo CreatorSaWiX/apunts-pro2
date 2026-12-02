@@ -5,6 +5,7 @@ readTime: "20 minutes"
 order: 12
 draft: false
 isNew: true
+hasSolutions: true
 ---
 
 ## 11.1 Internal Structure: Nodes and Pointers

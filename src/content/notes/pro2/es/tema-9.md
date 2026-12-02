@@ -5,6 +5,7 @@ readTime: "15 min"
 order: 10
 draft: false
 isUpdated: 1
+hasSolutions: true
 ---
 
 ## 9.1 Estructura interna y Atributos

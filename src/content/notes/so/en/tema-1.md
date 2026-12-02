@@ -4,6 +4,7 @@ description: "Role of the OS, execution modes, system calls, shell, inodes, link
 readTime: "15 min"
 order: 1
 draft: false
+hasSolutions: true
 ---
 
 ## 1.1 Introduction to operating systems

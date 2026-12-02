@@ -5,6 +5,7 @@ readTime: "15 min"
 order: 6
 draft: false
 isUpdated: 1
+hasSolutions: true
 ---
 
 ## 5.1. Propietats fonamentals i cotes

@@ -4,6 +4,7 @@ description: "Approximation of functions using polynomials, calculation of error
 order: 5
 readTime: "25 min"
 subject: "m2"
+hasSolutions: true
 ---
 
 The objective of this topic is to approximate complicated functions using very simple functions: polynomials. This allows us to calculate approximate values, difficult limits and study the local behavior of a function.

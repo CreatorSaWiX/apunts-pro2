@@ -3,6 +3,7 @@ title: "Tema 2: Recorridos, conexión y DFS"
 description: "Caminos, vértices de corte, distancias y el algoritmo de Búsqueda en Profundidad."
 readTime: "12 Min"
 order: 2
+hasSolutions: true
 ---
 
 ## 1. Conceptos

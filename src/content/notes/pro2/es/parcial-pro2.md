@@ -4,6 +4,7 @@ description: "Resumen tema 1 - tema 6"
 readTime: "4 min"
 order: 7
 draft: false
+hasSolutions: true
 ---
 
 ## 1. Clases y orientación a objetos (Opcional)

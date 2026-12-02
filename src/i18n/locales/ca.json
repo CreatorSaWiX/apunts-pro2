@@ -604,7 +604,8 @@
     "offline": "Emmagatzematge",
     "shortcuts": "Dreceres",
     "ai": "Assistent IA",
-    "about": "Quant a"
+    "about": "Quant a",
+    "expandNav": "Expandir navegació"
   },
   "hero": {
     "newVersion": "Hi ha una nova versió",
@@ -629,7 +630,14 @@
     "download": "Descarregar",
     "mobilePdfTip": "Pots descarregar o obrir el document a pantalla completa.",
     "pdfFallbackNotice": "El teu navegador mòbil no permet previsualitzar el PDF aquí dins, però el pots obrir o descarregar directament amb els botons.",
-    "readTime": "minuts de lectura"
+    "readTime": "minuts de lectura",
+    "toc": {
+      "onThisPage": "En aquesta pàgina",
+      "sections": "seccions",
+      "backToTop": "Tornar a dalt",
+      "hideToc": "Mode enfoc (amagar índex)",
+      "showToc": "Obrir índex"
+    }
   },
   "solutions": {
     "title": "Solucionaris de",

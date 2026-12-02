@@ -4,6 +4,7 @@ description: "Backtracking (tornada enrere), generació de subconjunts i permuta
 readTime: "12 min"
 order: 7
 draft: false
+hasSolutions: true
 ---
 
 ## 6.1. Esquema canònic de backtracking

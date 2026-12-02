@@ -3,6 +3,7 @@ title: "Tema 3: Listas e iteradores"
 description: "Estudio de las listas enlazadas y los iteradores para recorrer secuencias en C++."
 readTime: "9 min"
 order: 3
+hasSolutions: true
 ---
 
 ## 3.1 Listas vs vectores

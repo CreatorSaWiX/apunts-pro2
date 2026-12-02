@@ -3,6 +3,7 @@ title: "Topic 3: Lists and iterators"
 description: "Study of linked lists and iterators for traversing sequences in C++."
 readTime: "9 min"
 order: 3
+hasSolutions: true
 ---
 
 ## 3.1 Lists vs vectors

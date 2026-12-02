@@ -174,7 +174,7 @@ PremiumScrubber.displayName = 'PremiumScrubber';
 
 interface PortraitCarouselProps {
     sortedTopics: TopicNote[];
-    topicMeta: Map<string, { hasNew: boolean; newestUpdate: number }>;
+    topicMeta: Map<string, { hasNew: boolean; newestUpdate: number; hasSolutions: boolean }>;
     isMenuOpen: boolean;
     subject: string;
 }
@@ -428,7 +428,7 @@ const TopicCarouselMobile: React.FC<TopicCarouselProps> = React.memo(({ isMenuOp
 
 interface LandscapeViewProps {
     sortedTopics: TopicNote[];
-    topicMeta: Map<string, { hasNew: boolean; newestUpdate: number }>;
+    topicMeta: Map<string, { hasNew: boolean; newestUpdate: number; hasSolutions: boolean }>;
     subject: string;
     t: TFunction;
 }

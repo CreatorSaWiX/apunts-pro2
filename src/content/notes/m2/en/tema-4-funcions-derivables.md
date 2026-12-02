@@ -4,6 +4,7 @@ description: "Study of instantaneous change, differentiation rules, fundamental 
 order: 4
 readTime: "25 min"
 subject: "m2"
+hasSolutions: true
 ---
 
 In this topic we will learn to measure at what speed functions move. If in the previous topic we studied limits to know where a function was going, now we will study its instantaneous change.

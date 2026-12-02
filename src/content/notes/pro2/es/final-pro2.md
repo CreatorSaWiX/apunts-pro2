@@ -5,6 +5,7 @@ readTime: "8 min"
 order: 14
 draft: false
 isUpdated: 1
+hasSolutions: true
 ---
 
 ## 1. Tema 8: Punteros y memoria dinámica

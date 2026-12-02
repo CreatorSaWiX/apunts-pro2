@@ -4,6 +4,7 @@ description: "Summary topic 1 - topic 6"
 readTime: "4 min"
 order: 7
 draft: false
+hasSolutions: true
 ---
 
 ## 1. Classes and object orientation (Optional)

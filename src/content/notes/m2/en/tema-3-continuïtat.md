@@ -4,6 +4,7 @@ description: "Fundamental theorems of continuous functions: Bolzano, Weierstrass
 order: 3
 readTime: "20 min"
 subject: "m2"
+hasSolutions: true
 ---
 
 ## 1. Function (FM Review)

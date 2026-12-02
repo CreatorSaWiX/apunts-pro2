@@ -3,6 +3,7 @@ title: "Topic 5: Priority queues and general trees"
 description: "Advanced binary heap structures for queues and general trees."
 readTime: "8 min"
 order: 5
+hasSolutions: true
 ---
 
 ## 5.1 The priority queue

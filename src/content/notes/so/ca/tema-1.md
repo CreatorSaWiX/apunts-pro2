@@ -4,6 +4,7 @@ description: "Rol del SO, modes d'execució, crides a sistema, shell, inodes, en
 readTime: "15 min"
 order: 1
 draft: false
+hasSolutions: true
 ---
 
 ## 1.1 Introducció a SO

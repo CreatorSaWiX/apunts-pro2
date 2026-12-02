@@ -4,6 +4,7 @@ description: "Algorithmic efficiency, asymptotic notation (O, Ω, Θ), iterative
 readTime: "20 min"
 order: 1
 draft: false
+hasSolutions: true
 ---
 
 The running time of an algorithm, $T(n)$, is evaluated in terms of **input size** ($n$):

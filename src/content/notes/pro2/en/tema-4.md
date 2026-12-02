@@ -3,6 +3,7 @@ title: "Topic 4: Immersion and binary trees"
 description: "Overcome the limitations of recursion and achieve total and fast mastery of binary trees."
 readTime: "8 min"
 order: 4
+hasSolutions: true
 ---
 
 ## 4.1 Immersion

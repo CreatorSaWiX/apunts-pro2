@@ -6,6 +6,7 @@ readTime: "15 min"
 subject: "m1"
 draft: false
 isNew: true
+hasSolutions: true
 ---
 
 La **diagonalització** és el procés de trobar una base en la qual la matriu d'un endomorfisme és el més simple possible: una matriu diagonal. Això ens permet entendre l'estructura de l'aplicació i calcular potències de matrius de forma immediata.

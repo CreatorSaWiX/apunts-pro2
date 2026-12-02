@@ -5,6 +5,7 @@ readTime: "20 minuts"
 order: 12
 draft: false
 isNew: true
+hasSolutions: true
 ---
 
 ## 11.1 Estructura interna: Nodes i Punters

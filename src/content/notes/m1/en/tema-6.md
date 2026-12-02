@@ -6,6 +6,7 @@ readTime: "25 min"
 subject: "m1"
 draft: false
 isUpdated: 1
+hasSolutions: true
 ---
 
 ## 1. Vector space

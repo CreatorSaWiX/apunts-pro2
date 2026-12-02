@@ -5,6 +5,7 @@ readTime: "20 min"
 order: 9
 draft: false
 isUpdated: 2
+hasSolutions: true
 ---
 
 ## 8.1 La memoria en C++: Stack vs Heap

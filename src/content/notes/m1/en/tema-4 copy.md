@@ -3,6 +3,7 @@ title: "Topic 4: Trees and spanning trees"
 description: "The star structure. Characterization and the Prüfer sequence."
 readTime: "20 Min"
 order: 4
+hasSolutions: true
 ---
 
 A tree is computer science's preferred structure for representing hierarchies. Unlike an arbitrary graph where you can get stuck in a cycle (roundabout), trees purely expand without return routes.

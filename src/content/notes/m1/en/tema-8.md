@@ -6,6 +6,7 @@ readTime: "15 min"
 subject: "m1"
 draft: false
 isNew: true
+hasSolutions: true
 ---
 
 **Diagonalization** is the process of finding a basis in which the matrix of an endomorphism is as simple as possible: a diagonal matrix. This allows us to understand the structure of the map and compute powers of matrices immediately.

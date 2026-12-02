@@ -3,6 +3,7 @@ title: "Tema 2: Piles i cues"
 description: "Estructures de dades lineals d'accés restringit i convencions en C++."
 readTime: "8 min"
 order: 2
+hasSolutions: true
 ---
 
 ## 2.1 Convencions de C++

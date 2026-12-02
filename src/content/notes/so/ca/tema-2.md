@@ -4,6 +4,7 @@ description: "Makefiles, crides de baix nivell, eines d'inspecció i gestió d'e
 readTime: "15 min"
 order: 2
 draft: false
+hasSolutions: true
 ---
 
 ## 2.1 Cicle de compilació a UNIX

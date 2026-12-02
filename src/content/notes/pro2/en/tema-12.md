@@ -5,6 +5,7 @@ readTime: "20 minutes"
 order: 13
 draft: false
 isNew: true
+hasSolutions: true
 ---
 
 ## 12.1 Internal Structure: N-ary Nodes with `std::vector`

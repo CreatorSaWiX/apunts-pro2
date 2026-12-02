@@ -5,6 +5,7 @@ readTime: "20 minutos"
 order: 13
 draft: false
 isNew: true
+hasSolutions: true
 ---
 
 ## 12.1 Estructura interna: Nodos N-arios con `std::vector`

@@ -15,7 +15,7 @@ export interface LandscapeTopicCardProps {
     markAsSeen: (slug: string, updateTime?: number) => void;
     seenNewTopics: Set<string>;
     seenVersions: Record<string, number>;
-    topicMeta?: { hasNew: boolean; newestUpdate: number };
+    topicMeta?: { hasNew: boolean; newestUpdate: number; hasSolutions?: boolean };
     t: TFunction;
 }
 

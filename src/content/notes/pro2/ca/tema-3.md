@@ -3,6 +3,7 @@ title: "Tema 3: Llistes i iteradors"
 description: "Estudi de les llistes enllaçades i els iteradors per recórrer seqüències en C++."
 readTime: "9 min"
 order: 3
+hasSolutions: true
 ---
 
 ## 3.1 Llistes vs vectors

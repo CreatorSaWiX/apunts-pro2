@@ -3,6 +3,7 @@ title: "Tema 5: Cues de prioritat i arbres generals"
 description: "Estructures avançades de binary heaps per cues i arbres generals."
 readTime: "8 min"
 order: 5
+hasSolutions: true
 ---
 
 ## 5.1 La cua de prioritat

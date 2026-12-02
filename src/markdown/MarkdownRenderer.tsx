@@ -14,6 +14,7 @@ import "mafs/font.css"; // Mafs fonts
 
 import { remarkDirectiveRehype } from "./remarkDirectiveRehype";
 import { remarkCodeMetadata } from "./remarkCodeMetadata";
+import { rehypeHeadingIds } from "./rehypeHeadingIds";
 import Spinner from "../components/ui/Spinner";
 
 const CodeBlock = React.lazy(() => import("../components/ui/editors/CodeBlock"));
@@ -153,6 +154,8 @@ const Backtrack2DVisualizer = React.lazy(() => import("../components/ui/visualiz
 const DerangementsVisualizer = React.lazy(() => import("../components/ui/visualizers/eda/DerangementsVisualizer"));
 const HamiltonVisualizer = React.lazy(() => import("../components/ui/visualizers/eda/HamiltonVisualizer"));
 const KnapsackVisualizer = React.lazy(() => import("../components/ui/visualizers/eda/KnapsackVisualizer"));
+const PNPClassesVisualizer = React.lazy(() => import("../components/ui/visualizers/eda/PNPClassesVisualizer"));
+const ReductionTreeVisualizer = React.lazy(() => import("../components/ui/visualizers/eda/ReductionTreeVisualizer"));
 // — SO (operating systems) —
 const OpenSUSEShellPlayer = React.lazy(() => import("../components/ui/visualizers/so/OpenSUSEShellPlayer"));
 const OSMediatorViz = React.lazy(() => import("../components/ui/visualizers/so/OSMediatorViz"));
@@ -1385,6 +1388,20 @@ const defaultComponents: Record<string, React.FC<MarkdownComponentProps>> = {
             </SafeSuspense>
         );
     },
+    pnpviz: () => {
+        return (
+            <SafeSuspense>
+                <PNPClassesVisualizer />
+            </SafeSuspense>
+        );
+    },
+    reductiontreeviz: () => {
+        return (
+            <SafeSuspense>
+                <ReductionTreeVisualizer />
+            </SafeSuspense>
+        );
+    },
     vectorviz: () => {
         return (
             <SafeSuspense>
@@ -1858,11 +1875,14 @@ const defaultComponents: Record<string, React.FC<MarkdownComponentProps>> = {
             </code>
         );
     },
+    h1: ({ ...props }) => (
+        <h1 className="text-3xl md:text-4xl font-bold text-white mt-16 mb-6 scroll-mt-24 md:scroll-mt-28 tracking-tight" {...props} />
+    ),
     h2: ({ ...props }) => (
-        <h2 className="text-2xl md:text-3xl font-bold text-slate-100 mt-16 mb-6 scroll-mt-28 tracking-tight" {...props} />
+        <h2 className="text-2xl md:text-3xl font-bold text-slate-100 mt-16 mb-6 scroll-mt-24 md:scroll-mt-28 tracking-tight" {...props} />
     ),
     h3: ({ ...props }) => (
-        <h3 className="text-xl font-semibold text-white mt-10 mb-4 scroll-mt-28" {...props} />
+        <h3 className="text-xl font-semibold text-white mt-10 mb-4 scroll-mt-24 md:scroll-mt-28" {...props} />
     ),
     h4: ({ ...props }) => (
         <h4 className="text-sm font-bold -mb-4 text-slate-100" {...props} />
@@ -1933,7 +1953,7 @@ const rehypePluginsConfig = [
             'shellviz', 'download', 'videoviz', 'accordion', 'graph', 'callout', 'algoviz', 'oopviz', 'sqlviz', 'distinctviz', 'groupbyviz', 'aggregateviz', 'naturaljoinviz', 'unionviz', 'joinaggviz', 'extractviz', 'intervalviz', 'relalgviz', 'umlviz', 'uml2relviz', 'dmlviz', 'deleteviz', 'updateviz', 'dacviz', 'viewviz', 'viewupdviz', 'dbhierarchyviz', 'sessionviz', 'txviz', 'acidviz', 'interferencesviz', 'recoverviz', 'granuleviz', 'precedenceviz', 'lockviz', 'pr2fviz', 'isolationviz', 'deadlockviz', 'logviz', 'plpgsqlviz', 'returnviz', 'setofviz', 'varviz', 'foundviz', 'forloopviz', 'exceptionviz', 'ecaviz', 'triggerviz', 'tgvarsviz', 'trigretviz', 'incrtriggerviz', 'stmtguardviz', 'beforemodviz', 'beforefkviz', 'jdbcviz', 'jdbcconnviz', 'jdbcstmtviz', 'resultsetviz', 'sqlexceptionviz', 'storagearchviz', 'slottedpageviz', 'evviz', 'bplusviz', 'bplussizingviz', 'indexcostviz', 'multiindexviz', 'strategyviz', 'domainviz', 'assertionviz',
             'stackviz', 'queueviz', 'heapviz', 'bstviz', 'vectorviz', 'linkedlistviz', 'pointerviz',
             'listviz', 'bintreeviz', 'proofviz', 'mafs', 'threeviz', 'three',
-            'asymptoticviz', 'growthviz', 'dncviz', 'selectionsortviz', 'insertionsortviz', 'mergeviz', 'mergequeueviz', 'quicksortviz', 'hoarepartviz', 'fastpowerviz', 'mergerecviz', 'binarysearchviz', 'hybridmergeviz', 'mergebottomupviz', 'karatsubaviz', 'naivemultviz', 'naivematmultviz', 'strassenmatmultviz', 'hanoiviz', 'medianviz', 'bfprtviz', 'pqcompareviz', 'treetopoviz', 'minmaxheapviz', 'surarviz', 'enfonsarviz', 'ternaryheapviz', 'heapbuildviz', 'heapsortviz', 'dfsviz', 'bfsviz', 'dijkstraviz', 'graphrepviz', 'toposortviz', 'mstviz', 'gridbfsviz', 'jugsviz', 'backtrackviz', 'subsetsviz', 'subsetskviz', 'permutationsviz', 'nqueensviz', 'backtrack2dviz', 'derangementsviz', 'hamiltonviz', 'knapsackviz', 'dictviz', 'tadviz', 'directaddressviz', 'hashviz', 'collisionviz', 'chainingviz', 'openaddressviz', 'treeterviz', 'abcviz', 'abcdegenviz', 'avlrotviz', 'avlinsertviz', 'avldeleteviz', 'osmediatorviz', 'compileviz', 'processviz', 'procoverviewviz', 'processoverviewviz', 'signalpcbviz', 'killviz', 'sigactionviz', 'sigprocmaskviz', 'sigmaskviz', 'sigsuspendviz', 'alarmviz', 'forkviz', 'execviz', 'blockedviz', 'zombieviz', 'stoppedviz', 'contextswitchviz', 'schedulerviz', 'roundrobinviz', 'cfsviz', 'mmuviz', 'tlbviz', 'pagetableviz', 'pagingviz', 'memlayoutviz', 'sbrkviz', 'mallocviz', 'mmapviz', 'thrashingviz', 'pagefaultviz', 'sharedlibviz', 'cowviz', 'demandpagingviz', 'addrspaceviz', 'fragviz', 'pagereplaceviz', 'iolayersviz', 'kerneltablesviz', 'ioblockingviz', 'dup2viz', 'pipeviz', 'forkioviz', 'unixfsviz', 'threadmodelsviz', 'threadmemoryviz', 'pthreadviz', 'raceviz', 'mutexviz', 'linkedinviz', 'youtubeviz', 'object', 'mark'
+            'asymptoticviz', 'growthviz', 'dncviz', 'selectionsortviz', 'insertionsortviz', 'mergeviz', 'mergequeueviz', 'quicksortviz', 'hoarepartviz', 'fastpowerviz', 'mergerecviz', 'binarysearchviz', 'hybridmergeviz', 'mergebottomupviz', 'karatsubaviz', 'naivemultviz', 'naivematmultviz', 'strassenmatmultviz', 'hanoiviz', 'medianviz', 'bfprtviz', 'pqcompareviz', 'treetopoviz', 'minmaxheapviz', 'surarviz', 'enfonsarviz', 'ternaryheapviz', 'heapbuildviz', 'heapsortviz', 'dfsviz', 'bfsviz', 'dijkstraviz', 'graphrepviz', 'toposortviz', 'mstviz', 'gridbfsviz', 'jugsviz', 'backtrackviz', 'subsetsviz', 'subsetskviz', 'permutationsviz', 'nqueensviz', 'backtrack2dviz', 'derangementsviz', 'hamiltonviz', 'knapsackviz', 'pnpviz', 'reductiontreeviz', 'dictviz', 'tadviz', 'directaddressviz', 'hashviz', 'collisionviz', 'chainingviz', 'openaddressviz', 'treeterviz', 'abcviz', 'abcdegenviz', 'avlrotviz', 'avlinsertviz', 'avldeleteviz', 'osmediatorviz', 'compileviz', 'processviz', 'procoverviewviz', 'processoverviewviz', 'signalpcbviz', 'killviz', 'sigactionviz', 'sigprocmaskviz', 'sigmaskviz', 'sigsuspendviz', 'alarmviz', 'forkviz', 'execviz', 'blockedviz', 'zombieviz', 'stoppedviz', 'contextswitchviz', 'schedulerviz', 'roundrobinviz', 'cfsviz', 'mmuviz', 'tlbviz', 'pagetableviz', 'pagingviz', 'memlayoutviz', 'sbrkviz', 'mallocviz', 'mmapviz', 'thrashingviz', 'pagefaultviz', 'sharedlibviz', 'cowviz', 'demandpagingviz', 'addrspaceviz', 'fragviz', 'pagereplaceviz', 'iolayersviz', 'kerneltablesviz', 'ioblockingviz', 'dup2viz', 'pipeviz', 'forkioviz', 'unixfsviz', 'threadmodelsviz', 'threadmemoryviz', 'pthreadviz', 'raceviz', 'mutexviz', 'linkedinviz', 'youtubeviz', 'object', 'mark'
         ],
         attributes: {
             ...defaultSchema.attributes,
@@ -1982,10 +2002,13 @@ const rehypePluginsConfig = [
             'derangementsviz': [],
             'hamiltonviz': [],
             'knapsackviz': [],
+            'pnpviz': [],
+            'reductiontreeviz': [],
             'minmaxheapviz': ['type', 'variant'],
             'object': ['data', 'type', 'width', 'height'],
         }
-    }]
+    }],
+    rehypeHeadingIds,
 ];
 
 const remarkPluginsConfig = [remarkDirective, remarkDirectiveRehype, remarkCodeMetadata, remarkGfm, remarkMark, remarkMath];

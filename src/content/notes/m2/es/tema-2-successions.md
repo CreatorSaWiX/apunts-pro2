@@ -4,6 +4,7 @@ description: "Definiciones y criterios de convergencia."
 order: 2
 readTime: "15 min"
 subject: "m2"
+hasSolutions: true
 ---
 
 ## 1.1 Definición

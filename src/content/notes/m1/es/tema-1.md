@@ -3,6 +3,7 @@ title: "Tema 1: Conceptos básicos de grafos"
 description: "Introducción a la teoría de grafos: vértices, aristas, grados y representaciones."
 readTime: "15 Min"
 order: 1
+hasSolutions: true
 ---
 
 ¡Bienvenidos al mundo de los **Grafos**! 🕸️

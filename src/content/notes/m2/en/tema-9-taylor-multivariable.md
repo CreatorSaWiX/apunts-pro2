@@ -6,6 +6,7 @@ readTime: "30 min"
 subject: "m2"
 draft: false
 isUpdated: 1
+hasSolutions: true
 ---
 
 ## 1. Higher-order derivatives, Hessian and extrema

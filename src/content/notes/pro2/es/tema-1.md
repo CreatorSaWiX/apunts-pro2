@@ -3,6 +3,7 @@ title: "Tema 1: Clases y orientación a objetos"
 description: "Clases y diseño modular"
 readTime: "10 min"
 order: 1
+hasSolutions: true
 ---
 
 ## 1.1 Repaso: structs y paso de parámetros

@@ -4,6 +4,7 @@ description: "Definitions and convergence criteria."
 order: 2
 readTime: "15 min"
 subject: "m2"
+hasSolutions: true
 ---
 
 ## 1.1 Definition

@@ -901,6 +901,7 @@ const TopicCarousel: React.FC<TopicCarouselProps> = React.memo(({ isMenuOpen = f
                         const meta = topicMeta.get(topic.slug);
                         const hasNewTag = meta?.hasNew ?? false;
                         const newestUpdate = meta?.newestUpdate ?? 0;
+                        const hasSolutions = meta?.hasSolutions ?? !!topic.hasSolutions;
 
                         const isTopicNew = hasNewTag && !seenNewTopicsSet.has(topic.slug);
                         const isTopicUpdated = !isTopicNew && newestUpdate > (seenVersions[topic.slug] || 0);
@@ -1055,17 +1056,19 @@ const TopicCarousel: React.FC<TopicCarouselProps> = React.memo(({ isMenuOpen = f
                                                 <span>Test</span>
                                             </Link>
 
-                                            <Link
-                                                to={getTopicSolutionRoute(topic.slug)}
-                                                draggable={false}
-                                                onClick={(e) => { e.stopPropagation(); markAsSeen(topic.slug, newestUpdate); }}
-                                                className="text-slate-500 hover:text-emerald-400 text-sm font-medium flex items-center gap-2 transition-colors w-fit group/sol cursor-pointer"
-                                            >
-                                                <div className="p-1 rounded bg-white/5 group-hover/sol:bg-emerald-500/10 transition-colors">
-                                                    {isProgrammingSubject(subject) ? <Terminal size={12} /> : <Calculator size={12} />}
-                                                </div>
-                                                <span>{getTopicSolutionLabel(subject, topic.slug, t)}</span>
-                                            </Link>
+                                            {hasSolutions && (
+                                                <Link
+                                                    to={getTopicSolutionRoute(topic.slug)}
+                                                    draggable={false}
+                                                    onClick={(e) => { e.stopPropagation(); markAsSeen(topic.slug, newestUpdate); }}
+                                                    className="text-slate-500 hover:text-emerald-400 text-sm font-medium flex items-center gap-2 transition-colors w-fit group/sol cursor-pointer"
+                                                >
+                                                    <div className="p-1 rounded bg-white/5 group-hover/sol:bg-emerald-500/10 transition-colors">
+                                                        {isProgrammingSubject(subject) ? <Terminal size={12} /> : <Calculator size={12} />}
+                                                    </div>
+                                                    <span>{getTopicSolutionLabel(subject, topic.slug, t)}</span>
+                                                </Link>
+                                            )}
                                         </div>
                                     </div>
 

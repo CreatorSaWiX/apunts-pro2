@@ -4,6 +4,7 @@ description: "Absolute values, inequalities and complex numbers. Basic propertie
 order: 1
 readTime: "10 min"
 subject: "m2"
+hasSolutions: true
 ---
 
 ## 1.1 Definition

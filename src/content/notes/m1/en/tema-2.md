@@ -3,6 +3,7 @@ title: "Topic 2: Traversals, connectivity and DFS"
 description: "Paths, cut vertices, distances and the Depth-First Search algorithm."
 readTime: "12 Min"
 order: 2
+hasSolutions: true
 ---
 
 ## 1. Concepts

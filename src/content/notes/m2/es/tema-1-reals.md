@@ -4,6 +4,7 @@ description: "Valores absolutos, desigualdades y números complejos. Propiedades
 order: 1
 readTime: "10 min"
 subject: "m2"
+hasSolutions: true
 ---
 
 ## 1.1 Definición

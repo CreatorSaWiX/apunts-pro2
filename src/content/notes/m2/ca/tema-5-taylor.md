@@ -4,6 +4,7 @@ description: "Aproximació de funcions mitjançant polinomis, càlcul de l'error
 order: 5
 readTime: "25 min"
 subject: "m2"
+hasSolutions: true
 ---
 
 L'objectiu d'aquest tema és aproximar funcions complicades mitjançant funcions molt senzilles: els polinomis. Això ens permet calcular valors aproximats, límits difícils i estudiar el comportament local d'una funció.

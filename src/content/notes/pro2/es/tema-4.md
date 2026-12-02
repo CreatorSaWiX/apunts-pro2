@@ -3,6 +3,7 @@ title: "Tema 4: Inmersión y árboles binarios"
 description: "Vencer las limitaciones de la recursividad y dominio total y rápido de los árboles binarios."
 readTime: "8 min"
 order: 4
+hasSolutions: true
 ---
 
 ## 4.1 La inmersión

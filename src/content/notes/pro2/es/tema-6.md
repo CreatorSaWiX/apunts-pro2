@@ -3,6 +3,7 @@ title: "Tema 6: Árboles de búsqueda y maps"
 description: "BSTs para búsquedas logarítmicas y el potente contenedor asociativo map<K, V>."
 readTime: "10 min"
 order: 6
+hasSolutions: true
 ---
 
 ## 6.1 El problema de la búsqueda

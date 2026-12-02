@@ -4,6 +4,7 @@ description: "Eficiència algorísmica, notació asimptòtica (O, Ω, Θ), anàl
 readTime: "20 min"
 order: 1
 draft: false
+hasSolutions: true
 ---
 
 El temps d'execució d'un algorisme, $T(n)$, s'avalua en funció de la **mida de l'entrada** ($n$):

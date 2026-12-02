@@ -17,18 +17,23 @@ export const useTopicNotes = (
 ) => {
     return useMemo(() => {
         // Pass 1: Pre-compute metadata and available languages per slug — O(N)
-        const meta = new Map<string, { hasNew: boolean; newestUpdate: number }>();
+        const meta = new Map<string, { hasNew: boolean; newestUpdate: number; hasSolutions: boolean }>();
         const langsBySlug = new Map<string, Set<string>>();
 
         for (const note of allPersonalNotes) {
             // Build metadata map
             const existing = meta.get(note.slug);
             if (!existing) {
-                meta.set(note.slug, { hasNew: !!note.isNew, newestUpdate: note.isUpdated || 0 });
+                meta.set(note.slug, {
+                    hasNew: !!note.isNew,
+                    newestUpdate: note.isUpdated || 0,
+                    hasSolutions: !!note.hasSolutions,
+                });
             } else {
                 if (note.isNew) existing.hasNew = true;
                 const upd = note.isUpdated || 0;
                 if (upd > existing.newestUpdate) existing.newestUpdate = upd;
+                if (note.hasSolutions) existing.hasSolutions = true;
             }
 
             // Build slug → available languages map (only non-draft)

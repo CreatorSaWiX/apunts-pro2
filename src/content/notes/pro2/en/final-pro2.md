@@ -5,6 +5,7 @@ readTime: "8 min"
 order: 14
 draft: false
 isUpdated: 1
+hasSolutions: true
 ---
 
 ## 1. Topic 8: Pointers and dynamic memory

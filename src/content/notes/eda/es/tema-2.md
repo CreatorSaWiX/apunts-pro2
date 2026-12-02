@@ -4,6 +4,7 @@ description: "Recurrencias divisoras y sustractivas, ordenación (MergeSort, Qui
 readTime: "45 min"
 order: 2
 draft: false
+hasSolutions: true
 ---
 
 El paradigma de **divide y vencerás** descompone un problema de tamaño $n$ en subproblemas menores de la misma naturaleza, los resuelve de forma recursiva y combina sus resultados para obtener la solución global.

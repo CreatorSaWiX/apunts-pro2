@@ -4,6 +4,7 @@ description: "Teoremes fonamentals de les funcions contínues: Bolzano, Weierstr
 order: 3
 readTime: "20 min"
 subject: "m2"
+hasSolutions: true
 ---
 
 ## 1. Funció (Repàs FM)

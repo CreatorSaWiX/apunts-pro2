@@ -4,6 +4,7 @@ description: "Recurrències divisores i subtractives, ordenació (MergeSort, Qui
 readTime: "45 min"
 order: 2
 draft: false
+hasSolutions: true
 ---
 
 El paradigma de **dividir i vèncer** descomposa un problema de mida $n$ en subproblemes menors de la mateixa naturalesa, els resol de forma recursiva i en combina els resultats per obtenir la solució global.

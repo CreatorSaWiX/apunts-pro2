@@ -4,6 +4,7 @@ description: "Makefiles, low-level calls, binary inspection tools, and error man
 readTime: "15 min"
 order: 2
 draft: false
+hasSolutions: true
 ---
 
 ## 2.1 Compilation pipeline in UNIX

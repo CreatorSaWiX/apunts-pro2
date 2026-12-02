@@ -6,6 +6,7 @@ readTime: "30 min"
 subject: "m2"
 draft: false
 isUpdated: 1
+hasSolutions: true
 ---
 
 ## 1. Euclidean space $\mathbb{R}^n$ and distance

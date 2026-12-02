@@ -59,6 +59,7 @@ const SPECIAL_TOPIC_ROUTES: Record<string, string> = {
     'so-tema-1': '/tema/so-lab-1',
     'so-tema-2': '/tema/so-lab-2',
     'so-tema-3': '/tema/so-lab-3',
+    'm1-tema-4 copy': '/tema/m1-tema-4/solucionaris',
 };
 
 export const getTopicSolutionRoute = (topicSlug: string): string => {

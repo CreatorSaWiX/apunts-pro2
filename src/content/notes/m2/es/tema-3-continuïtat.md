@@ -4,6 +4,7 @@ description: "Teoremas fundamentales de las funciones continuas: Bolzano, Weiers
 order: 3
 readTime: "20 min"
 subject: "m2"
+hasSolutions: true
 ---
 
 ## 1. Función (Repaso FM)

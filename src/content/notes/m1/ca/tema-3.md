@@ -3,6 +3,7 @@ title: "Tema 3: Grafs Eulerians i Hamiltonians"
 description: "Camins i cicles i els seus teoremes associats."
 readTime: "15 Min"
 order: 3
+hasSolutions: true
 ---
 
 Els grafs eulerians i hamiltonians responen a dos problemes clàssics: recórrer totes les arestes sense repetir-ne cap (eulerià) i recórrer tots els vèrtexs sense repetir-ne cap (hamiltonià).

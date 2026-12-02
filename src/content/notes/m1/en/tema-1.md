@@ -3,6 +3,7 @@ title: "Topic 1: Basic concepts of graphs"
 description: "Introduction to graph theory: vertices, edges, degrees, and representations."
 readTime: "15 Min"
 order: 1
+hasSolutions: true
 ---
 
 Welcome to the world of **Graphs**! 🕸️

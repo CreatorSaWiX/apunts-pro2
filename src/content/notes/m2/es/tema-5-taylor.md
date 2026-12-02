@@ -4,6 +4,7 @@ description: "Aproximación de funciones mediante polinomios, cálculo del error
 order: 5
 readTime: "25 min"
 subject: "m2"
+hasSolutions: true
 ---
 
 El objetivo de este tema es aproximar funciones complicadas mediante funciones muy sencillas: los polinomios. Esto nos permite calcular valores aproximados, límites difíciles y estudiar el comportamiento local de una función.

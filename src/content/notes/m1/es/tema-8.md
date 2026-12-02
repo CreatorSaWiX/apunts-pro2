@@ -6,6 +6,7 @@ readTime: "15 min"
 subject: "m1"
 draft: false
 isNew: true
+hasSolutions: true
 ---
 
 La **diagonalización** es el proceso de encontrar una base en la que la matriz de un endomorfismo es lo más simple posible: una matriz diagonal. Esto nos permite entender la estructura de la aplicación y calcular potencias de matrices de forma inmediata.

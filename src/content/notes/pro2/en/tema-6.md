@@ -3,6 +3,7 @@ title: "Topic 6: Search trees and maps"
 description: "BSTs for logarithmic searches and the powerful associative container map<K, V>."
 readTime: "10 min"
 order: 6
+hasSolutions: true
 ---
 
 ## 6.1 The search problem

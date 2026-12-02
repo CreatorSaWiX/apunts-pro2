@@ -3,6 +3,7 @@ title: "Tema 3: Grafos Eulerianos y Hamiltonianos"
 description: "Caminos y ciclos y sus teoremas asociados."
 readTime: "15 Min"
 order: 3
+hasSolutions: true
 ---
 
 Los grafos eulerianos y hamiltonianos responden a dos problemas clásicos: recorrer todas las aristas sin repetir ninguna (euleriano) y recorrer todos los vértices sin repetir ninguno (hamiltoniano).

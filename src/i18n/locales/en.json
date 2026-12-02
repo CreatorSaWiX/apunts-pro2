@@ -603,7 +603,8 @@
     "offline": "Storage",
     "shortcuts": "Shortcuts",
     "ai": "AI Assistant",
-    "about": "About"
+    "about": "About",
+    "expandNav": "Expand navigation"
   },
   "hero": {
     "newVersion": "There is a new version",
@@ -628,7 +629,14 @@
     "download": "Download",
     "mobilePdfTip": "You can download or open the document in full screen.",
     "pdfFallbackNotice": "Your mobile browser cannot preview the PDF here, but you can open or download it directly with the buttons.",
-    "readTime": "minute read"
+    "readTime": "minute read",
+    "toc": {
+      "onThisPage": "On this page",
+      "sections": "sections",
+      "backToTop": "Back to top",
+      "hideToc": "Focus mode (hide contents)",
+      "showToc": "Open contents"
+    }
   },
   "solutions": {
     "title": "Solutions for",

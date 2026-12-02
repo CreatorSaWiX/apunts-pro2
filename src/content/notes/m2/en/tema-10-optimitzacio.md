@@ -6,6 +6,7 @@ readTime: "45 min"
 subject: "m2"
 draft: false
 isNew: true
+hasSolutions: true
 ---
 
 Optimization consists of finding the values where a function reaches its maximum or minimum. In several variables, we distinguish three scenarios: **free** extrema (without restrictions), **constrained** extrema (on a curve or surface) and **absolute** extrema (in a closed and bounded domain).

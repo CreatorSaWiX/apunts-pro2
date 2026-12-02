@@ -3,6 +3,7 @@ title: "Tema 4: Immersió i arbres binaris"
 description: "Vèncer les limitacions de la recursivitat i domini total i ràpid dels arbres binaris."
 readTime: "8 min"
 order: 4
+hasSolutions: true
 ---
 
 ## 4.1 La immersió
